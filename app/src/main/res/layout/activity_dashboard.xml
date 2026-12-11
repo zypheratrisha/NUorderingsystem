@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="NU Ordering System"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#082B68"/>
+
+    <TextView
+        android:id="@+id/txtWelcome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#082B68"
+        android:layout_marginTop="35dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose your food"
+        android:textSize="18sp"
+        android:textColor="#333333"
+        android:layout_marginTop="30dp"/>
+
+    <RadioGroup
+        android:id="@+id/foodGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="15dp">
+
+        <RadioButton
+            android:id="@+id/rbBurger"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Burger - ₱65"
+            android:textSize="17sp"/>
+
+        <RadioButton
+            android:id="@+id/rbFries"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Fries - ₱45"
+            android:textSize="17sp"/>
+
+        <RadioButton
+            android:id="@+id/rbIcedTea"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Iced Tea - ₱35"
+            android:textSize="17sp"/>
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnViewOrder"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="VIEW ORDER"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#082B68"
+        android:layout_marginTop="40dp"/>
+
+</LinearLayout>

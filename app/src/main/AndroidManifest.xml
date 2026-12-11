@@ -9,6 +9,15 @@
         android:theme="@style/Theme.NUOrderingsystem">
 
         <activity
+            android:name=".OrderSummaryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
             android:name=".MainActivity"
             android:exported="true">
 

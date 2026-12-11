@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="txtWelcome" type="id"/>
+    <item name="foodGroup" type="id"/>
+    <item name="rbBurger" type="id"/>
+    <item name="rbFries" type="id"/>
+    <item name="rbIcedTea" type="id"/>
+    <item name="btnViewOrder" type="id"/>
+
+    <item name="txtFood" type="id"/>
+    <item name="txtPrice" type="id"/>
+    <item name="txtCustomer" type="id"/>
+    <item name="btnShare" type="id"/>
+</resources>
